@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SehatKita — Edukasi Kesehatan & Gaya Hidup Cerah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand">
+        <span class="brand-icon">☀️</span>
+        <span class="brand-text">Sehat<span>Kita</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#pilar">Pilar Kesehatan</a>
+        <a href="#artikel">Artikel</a>
+        <a href="#kalkulator">Kalkulator BMI</a>
+        <a href="#tips-harian">Tips & Hidrasi</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge-pill">✨ Hidup Sehat, Penuh Energi Setiap Hari</span>
+        <h1>Wujudkan Gaya Hidup Sehat yang <span class="highlight">Cerah & Menyenangkan</span></h1>
+        <p>Temukan panduan nutrisi seimbang, kebugaran fisik, kesehatan mental, hingga kalkulator indeks massa tubuh dalam satu platform edukasi terpercaya.</p>
+        <div class="hero-actions">
+          <a href="#artikel" class="btn btn-primary">Jelajahi Artikel</a>
+          <a href="#kalkulator" class="btn btn-secondary">Cek BMI Sekarang</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>4+</strong>
+            <span>Pilar Kesehatan</span>
+          </div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span>Gratis & Interaktif</span>
+          </div>
+          <div class="stat-item">
+            <strong>8 Gelas</strong>
+            <span>Target Hidrasi</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ILUSTRASI SVG CERAH -->
+      <div class="hero-visual">
+        <svg viewBox="0 0 420 360" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+          <!-- Latar Belakang Lingkaran -->
+          <circle cx="220" cy="180" r="150" fill="#E0F2FE" />
+          <circle cx="290" cy="95" r="45" fill="#FDE047" />
+          <!-- Sinar Matahari -->
+          <g stroke="#FACC15" stroke-width="5" stroke-linecap="round">
+            <line x1="290" y1="30" x2="290" y2="15" />
+            <line x1="290" y1="160" x2="290" y2="175" />
+            <line x1="225" y1="95" x2="210" y2="95" />
+            <line x1="355" y1="95" x2="370" y2="95" />
+            <line x1="244" y1="49" x2="233" y2="38" />
+            <line x1="336" y1="141" x2="347" y2="152" />
+            <line x1="336" y1="49" x2="347" y2="38" />
+            <line x1="244" y1="141" x2="233" y2="152" />
+          </g>
+          <!-- Awan Lembut -->
+          <path d="M75 130C75 116.193 86.1929 105 100 105C103.41 105 106.66 105.683 109.622 106.919C114.69 94.634 126.8 86 140.91 86C159.685 86 174.91 101.225 174.91 120C174.91 120.777 174.884 121.547 174.832 122.311C183.483 125.093 189.75 133.204 189.75 142.75C189.75 154.624 180.124 164.25 168.25 164.25H96.5C84.6259 164.25 75 154.624 75 142.75V130Z" fill="#FFFFFF"/>
+          <!-- Bukit Hijau/Teal Cerah -->
+          <path d="M50 295C95 245 180 245 230 295H50Z" fill="#38BDF8"/>
+          <path d="M160 295C215 235 315 235 370 295H160Z" fill="#0EA5E9"/>
+          <!-- Karakter Aktif Melompat Bahagia -->
+          <circle cx="215" cy="155" r="22" fill="#FDBA74"/>
+          <path d="M195 148C198 132 232 132 235 148" fill="#1E293B"/>
+          <!-- Badan -->
+          <rect x="197" y="182" width="36" height="52" rx="16" fill="#FB7185"/>
+          <!-- Tangan terangkat -->
+          <path d="M198 192L165 162" stroke="#FDBA74" stroke-width="11" stroke-linecap="round"/>
+          <path d="M232 192L265 162" stroke="#FDBA74" stroke-width="11" stroke-linecap="round"/>
+          <!-- Kaki -->
+          <path d="M205 230L188 272" stroke="#0284C7" stroke-width="12" stroke-linecap="round"/>
+          <path d="M225 230L245 270" stroke="#0284C7" stroke-width="12" stroke-linecap="round"/>
+          <!-- Kartu Floating Detak Jantung -->
+          <rect x="65" y="195" width="105" height="52" rx="14" fill="#FFFFFF" />
+          <circle cx="90" cy="221" r="14" fill="#FFE4E6"/>
+          <path d="M84 221H87L89 216L92 226L94 221H96" stroke="#F43F5E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="112" y="213" width="44" height="6" rx="3" fill="#CBD5E1"/>
+          <rect x="112" y="224" width="30" height="6" rx="3" fill="#38BDF8"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILAR KESEHATAN (FILTER INTERAKTIF) -->
+  <section id="pilar" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Fokus Utama</span>
+        <h2>4 Pilar Kesehatan Utama</h2>
+        <p>Klik salah satu kategori di bawah untuk menyaring artikel edukasi sesuai kebutuhan Anda.</p>
+      </div>
+
+      <div class="pillars-grid" id="pillarsGrid">
+        <button class="pillar-card active" data-category="Semua">
+          <div class="pillar-icon bg-sky">🌈</div>
+          <h3>Semua Topik</h3>
+          <p>Lihat seluruh koleksi artikel kesehatan pilihan.</p>
+        </button>
+
+        <button class="pillar-card" data-category="Nutrisi">
+          <div class="pillar-icon bg-amber">🥗</div>
+          <h3>Nutrisi & Gizi</h3>
+          <p>Pola makan seimbang, vitamin, dan hidrasi tubuh.</p>
+        </button>
+
+        <button class="pillar-card" data-category="Mental">
+          <div class="pillar-icon bg-coral">🧘</div>
+          <h3>Kesehatan Mental</h3>
+          <p>Kelola stres, kualitas tidur, dan mindfulness.</p>
+        </button>
+
+        <button class="pillar-card" data-category="Olahraga">
+          <div class="pillar-icon bg-teal">🏃</div>
+          <h3>Olahraga & Fisik</h3>
+          <p>Aktivitas kardio, peregangan, dan kebugaran harian.</p>
+        </button>
+
+        <button class="pillar-card" data-category="Pencegahan">
+          <div class="pillar-icon bg-indigo">🛡️</div>
+          <h3>Pencegahan Penyakit</h3>
+          <p>Imunitas tubuh, cek rutin, dan kebiasaan higienis.</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAFTAR ARTIKEL -->
+  <section id="artikel" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Wawasan Terkini</span>
+        <h2>Artikel Edukasi Kesehatan</h2>
+        <p id="filterStatus">Menampilkan semua artikel kesehatan terbaru.</p>
+      </div>
+
+      <div class="articles-grid" id="articlesGrid">
+        <!-- Diisi otomatis oleh script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- KALKULATOR BMI -->
+  <section id="kalkulator" class="section">
+    <div class="container">
+      <div class="bmi-wrapper">
+        <div class="bmi-form-box">
+          <span class="section-tag">Alat Cek Mandiri</span>
+          <h2>Kalkulator BMI (Indeks Massa Tubuh)</h2>
+          <p>Ketahui status berat badan ideal Anda dan dapatkan saran kesehatan personal secara instan.</p>
+
+          <form id="bmiForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="berat">Berat Badan (kg)</label>
+                <input type="number" id="berat" placeholder="Contoh: 62" min="20" max="300" step="0.1" required />
+              </div>
+              <div class="form-group">
+                <label for="tinggi">Tinggi Badan (cm)</label>
+                <input type="number" id="tinggi" placeholder="Contoh: 168" min="80" max="250" step="0.1" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Hitung BMI Saya</button>
+          </form>
+        </div>
+
+        <div class="bmi-result-box" id="bmiResultBox">
+          <div class="bmi-placeholder" id="bmiPlaceholder">
+            <div class="placeholder-emoji">⚖️</div>
+            <h3>Hasil Analisis BMI</h3>
+            <p>Masukkan berat dan tinggi badan Anda di samping untuk melihat skor BMI serta rentang berat badan ideal.</p>
+          </div>
+
+          <div class="bmi-output hidden" id="bmiOutput">
+            <span class="bmi-label">Skor BMI Anda</span>
+            <div class="bmi-score-row">
+              <span class="bmi-number" id="bmiScore">0.0</span>
+              <span class="bmi-badge" id="bmiCategory">-</span>
+            </div>
+
+            <!-- Bar Visual BMI -->
+            <div class="bmi-bar-container">
+              <div class="bmi-bar">
+                <div class="bar-seg seg-under"></div>
+                <div class="bar-seg seg-normal"></div>
+                <div class="bar-seg seg-over"></div>
+                <div class="bar-seg seg-obese"></div>
+              </div>
+              <div class="bmi-pointer" id="bmiPointer">▲</div>
+              <div class="bmi-scale-labels">
+                <span>Kurus (&lt;18.5)</span>
+                <span>Normal</span>
+                <span>Berlebih</span>
+                <span>Obesitas</span>
+              </div>
+            </div>
+
+            <div class="ideal-weight-info" id="idealWeightInfo"></div>
+            <p class="bmi-advice" id="bmiAdvice"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS HARIAN & PELACAK HIDRASI -->
+  <section id="tips-harian" class="section section-alt">
+    <div class="container">
+      <div class="tools-grid">
+        <!-- Kartu Tips Acak -->
+        <div class="tool-card tip-card">
+          <div class="tool-header">
+            <span class="tool-badge">💡 Tips Kesehatan Harian</span>
+          </div>
+          <blockquote id="dailyTipText">
+            "Mulailah pagi Anda dengan segelas air putih hangat sebelum mengonsumsi kopi atau sarapan untuk mengaktifkan metabolisme tubuh."
+          </blockquote>
+          <div class="tip-actions">
+            <button id="newTipBtn" class="btn btn-primary">🔄 Tips Lainnya</button>
+            <button id="copyTipBtn" class="btn btn-outline">📋 Salin Tips</button>
+          </div>
+        </div>
+
+        <!-- Pelacak Hidrasi -->
+        <div class="tool-card hydration-card">
+          <div class="tool-header">
+            <span class="tool-badge">💧 Pelacak Hidrasi Harian</span>
+            <span class="hydration-count" id="hydrationCount">0 / 8 Gelas</span>
+          </div>
+          <p>Klik ikon gelas setiap kali Anda minum air putih (250 ml per gelas).</p>
+          <div class="glasses-grid" id="glassesGrid">
+            <!-- Diisi otomatis oleh script.js -->
+          </div>
+          <div class="hydration-footer">
+            <span id="hydrationStatus">Ayo mulai minum gelas pertamamu hari ini!</span>
+            <button id="resetHydrationBtn" class="btn-link">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container faq-container">
+      <div class="section-header">
+        <span class="section-tag">Tanya Jawab</span>
+        <h2>Pertanyaan Umum Seputar Kesehatan</h2>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Berapa lama durasi olahraga yang disarankan dalam seminggu?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>WHO merekomendasikan setidaknya 150 menit aktivitas fisik aerobik intensitas sedang (seperti jalan cepat atau bersepeda santai) per minggu, atau sekitar 30 menit sehari selama 5 hari.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Apakah minum 8 gelas air per hari berlaku untuk semua orang?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>8 gelas (sekitar 2 liter) adalah panduan umum yang baik. Namun, kebutuhan cairan bisa meningkat jika Anda banyak berolahraga, berada di cuaca panas, atau sedang dalam masa pemulihan.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Bagaimana cara memperbaiki jadwal tidur yang berantakan?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Usahakan tidur dan bangun pada jam yang sama setiap hari (termasuk akhir pekan), hindari kafein 6 jam sebelum tidur, dan jauhkan layar ponsel minimal 30–60 menit sebelum terlelap.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-icon">☀️</span>
+          <span class="brand-text">Sehat<span>Kita</span></span>
+        </div>
+        <p class="footer-desc">Platform edukasi kesehatan interaktif untuk mendukung kebiasaan hidup sehat yang cerah dan berkelanjutan.</p>
+      </div>
+      <p class="disclaimer">*Catatan: Informasi di website ini bersifat edukatif dan tidak menggantikan diagnosis atau saran medis profesional dari dokter.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL BACA ARTIKEL -->
+  <div class="modal-backdrop hidden" id="articleModal">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeModalBtn" aria-label="Tutup">✕</button>
+      <span class="modal-category" id="modalCategory">Kategori</span>
+      <h2 id="modalTitle">Judul Artikel</h2>
+      <div class="modal-meta" id="modalMeta">Waktu baca • Penulis</div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
